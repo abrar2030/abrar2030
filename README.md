@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-Visit-56D4DD?style=for-the-badge)](https://abrar2030.github.io/Whoami)&nbsp;&nbsp;
 [![QuantSingularity](https://img.shields.io/badge/QuantSingularity-Live_Site-E8A33D?style=for-the-badge)](https://quantsingularity.github.io/Ledger/)
-![Profile Views](https://komarev.com/ghpvc/?username=abrar2030&style=for-the-badge&color=blueviolet&label=Profile+Views&abbreviated=true)&nbsp;&nbsp;
+![Profile Views](https://komarev.com/ghpvc/?username=abrar2030&style=for-the-badge&color=blueviolet&label=Profile+Views&abbreviated=true)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 Quantitative researcher and engineer building **explainable, production-ready AI systems** for real-world financial environments. My work spans portfolio optimization, volatility forecasting, market microstructure analysis, and CBDC liquidity management.
 
-Currently completing an **MSc in Financial Engineering** at WorldQuant University while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
+I hold an MSc in Financial Engineering (in progress, WorldQuant University) and a BSc in Computer Science (Stipendium Hungaricum full scholarship, E&ouml;tv&ouml;s Lor&aacute;nd University, Budapest, selected from over 10,000 applicants), while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
 
 ---
 
@@ -29,7 +29,7 @@ Currently completing an **MSc in Financial Engineering** at WorldQuant Universit
 ---
 
 ## 🛠️ Languages & Tools
- 
+
 <div align="center">
 <table>
   <tr>
@@ -44,10 +44,14 @@ Currently completing an **MSc in Financial Engineering** at WorldQuant Universit
 
 | Project | Description | Stack |
 |---|---|---|
-| [**QuantumAlpha**](https://github.com/quantsingularity/QuantumAlpha) | AI-driven hedge fund platform: RL/ML alpha models, risk and execution microservices | `Python` |
-| [**Fluxion**](https://github.com/quantsingularity/Fluxion) | ZK-powered synthetic asset liquidity engine with a real Circom/Groth16 circuit and Chainlink CCIP routing | `Python` `Solidity` |
-| [**ChainFinity**](https://github.com/quantsingularity/ChainFinity) | Cross-chain DeFi risk management platform with TensorFlow/LSTM volatility forecasting | `FastAPI` `Solidity` |
 | [**AADXVA**](https://github.com/quantsingularity/AADXVA) | Header-only C++20 adjoint algorithmic differentiation engine for equity XVA and wrong-way risk | `C++20` |
+| [**AlphaMind**](https://github.com/quantsingularity/AlphaMind) | Institutional-grade AI trading system: alternative data, RL/ensemble models, smart order routing, Bayesian VaR risk framework | `Python` |
+| [**ChainFinity**](https://github.com/quantsingularity/ChainFinity) | Cross-chain DeFi risk management platform with TensorFlow/LSTM volatility forecasting | `FastAPI` `Solidity` |
+| [**Fluxion**](https://github.com/quantsingularity/Fluxion) | ZK-powered synthetic asset liquidity engine with a real Circom/Groth16 circuit and Chainlink CCIP routing | `Python` `Solidity` |
+| [**QuantLOB**](https://github.com/quantsingularity/QuantLOB) | High-performance limit order book simulator with nanosecond-level event processing and LOBSTER replay | `C++20` |
+| [**QuantumAlpha**](https://github.com/quantsingularity/QuantumAlpha) | AI-driven hedge fund platform: RL/ML alpha models, risk and execution microservices | `Python` |
+| [**radonlab**](https://github.com/quantsingularity/radonlab) | Python library for Monte Carlo Greeks on discontinuous payoffs via likelihood-ratio, smoothing, and conditional MC, published on PyPI | `Python` |
+| [**radonlab-cpp**](https://github.com/quantsingularity/radonlab-cpp) | Header-only C++20 companion to radonlab with adjoint algorithmic differentiation and exact second-order Greeks, cross-validated to 1e-9 | `C++20` |
 
 <div align="center">
 
@@ -59,10 +63,11 @@ Currently completing an **MSc in Financial Engineering** at WorldQuant Universit
 
 ## 📝 Research & Publications
 
-> 4 papers published on **SSRN** covering quantitative finance, DeFi, and AI-driven market systems.
+> 4 preprint papers published on **ResearchGate**, **Zenodo**, and **SSRN**, covering quantitative finance, DeFi, and AI-driven market systems.
 
 [![SSRN](https://img.shields.io/badge/SSRN-Research_Papers-154881?style=flat-square&logo=ssrn&logoColor=white)](https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10498476)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Abrar-Ahmed-59)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=fbBhpwIAAAAJ&hl=en)
 
 <details>
 <summary><b>Research Interests</b></summary>
@@ -73,7 +78,21 @@ Currently completing an **MSc in Financial Engineering** at WorldQuant Universit
 - 🕵️ Market Microstructure & Spoofing Detection
 - 🔬 Deep Reinforcement Learning for Trading
 - ⚛️ Quantum Finance
+- 🧮 Adjoint Algorithmic Differentiation & Counterparty Risk (XVA)
+- 🎲 Monte Carlo Methods & Variance Reduction for Derivatives Pricing
+- 🧠 Explainable AI & Model Interpretability in Finance
+- 📊 Portfolio Optimization & Risk-Aware Asset Allocation
+- 🤝 Multi-Agent Systems for Financial Automation
 
 </details>
+
+---
+
+## 🎓 Licenses & Certifications
+
+- **Deep Learning Fundamentals Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/08d19edd-8038-476a-a874-bf8a8d29aff2)
+- **Foundations of Financial Engineering** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/33821474-c2f4-43a8-9e33-0a2fc5eb64f1)
+- **Applied AI Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/14e2b4d4-c845-4a3e-a2ba-fed860deb5e6)
+- **Applied Data Science Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/6f482853-9ace-4f53-872f-ee534f785a91)
 
 ---
