@@ -63,15 +63,13 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 
 ## 📝 Research & Publications
 
-> 4 preprint papers published on **ResearchGate**, **Zenodo**, and **SSRN**, covering quantitative finance, DeFi, and AI-driven market systems.
+> Four papers published on **ResearchGate**, **Zenodo**, and **SSRN**, covering quantitative finance, DeFi, and AI-driven market systems.
 
 [![SSRN](https://img.shields.io/badge/SSRN-Research_Papers-154881?style=flat-square&logo=ssrn&logoColor=white)](https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10498476)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Abrar-Ahmed-59)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=fbBhpwIAAAAJ&hl=en)
 
-<details>
-<summary><b>Research Interests</b></summary>
-<br>
+## Research Interests
 
 - 📉 Volatility Forecasting & Regime Detection
 - 🏦 CBDC Liquidity Management Systems
@@ -83,8 +81,6 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 - 🧠 Explainable AI & Model Interpretability in Finance
 - 📊 Portfolio Optimization & Risk-Aware Asset Allocation
 - 🤝 Multi-Agent Systems for Financial Automation
-
-</details>
 
 ---
 
