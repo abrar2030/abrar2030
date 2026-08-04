@@ -43,6 +43,7 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 ## 🧮 Quant & ML Skills
  
 <div align="center">
+  
 **Quant Finance & Financial Engineering**
  
 ![Stochastic Calculus](https://img.shields.io/badge/-Stochastic%20Calculus-06B6D4?style=flat-square)
