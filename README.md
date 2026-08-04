@@ -73,13 +73,28 @@ Four papers published across SSRN, ResearchGate, and Zenodo, covering quantitati
 
 ## Research Interests
 
-| | |
-|---|---|
-| Volatility forecasting and regime detection | Deep reinforcement learning for trading |
-| CBDC liquidity management and systemic risk | Quantum finance and quantum machine learning |
-| Market microstructure and spoofing detection | Adjoint differentiation and counterparty risk |
-| Monte Carlo methods for derivatives pricing | Explainable AI and model interpretability |
-| Portfolio optimization and risk allocation | Multi-agent systems for financial automation |
+<table>
+<tr>
+<td>Volatility forecasting and regime detection</td>
+<td>Deep reinforcement learning for trading</td>
+</tr>
+<tr>
+<td>CBDC liquidity management and systemic risk</td>
+<td>Quantum finance and quantum machine learning</td>
+</tr>
+<tr>
+<td>Market microstructure and spoofing detection</td>
+<td>Adjoint differentiation and counterparty risk</td>
+</tr>
+<tr>
+<td>Monte Carlo methods for derivatives pricing</td>
+<td>Explainable AI and model interpretability</td>
+</tr>
+<tr>
+<td>Portfolio optimization and risk allocation</td>
+<td>Multi-agent systems for financial automation</td>
+</tr>
+</table>
 
 ## Licenses and Certifications
 
