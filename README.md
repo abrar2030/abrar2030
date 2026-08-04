@@ -69,17 +69,19 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Abrar-Ahmed-59)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=fbBhpwIAAAAJ&hl=en)
 
-## Research Interests
+---
+
+## 🔎 Research Interests
 
 - 📉 Volatility Forecasting & Regime Detection
-- 🏦 CBDC Liquidity Management Systems
+- 🏦 CBDC Liquidity Management & Systemic Risk
 - 🕵️ Market Microstructure & Spoofing Detection
 - 🔬 Deep Reinforcement Learning for Trading
-- ⚛️ Quantum Finance
-- 🧮 Adjoint Algorithmic Differentiation & Counterparty Risk (XVA)
-- 🎲 Monte Carlo Methods & Variance Reduction for Derivatives Pricing
-- 🧠 Explainable AI & Model Interpretability in Finance
-- 📊 Portfolio Optimization & Risk-Aware Asset Allocation
+- ⚛️ Quantum Finance & Quantum Machine Learning
+- 🧮 Adjoint Differentiation & Counterparty Risk
+- 🎲 Monte Carlo Methods for Derivatives Pricing
+- 🧠 Explainable AI & Model Interpretability
+- 📈 Portfolio Optimization & Risk Allocation
 - 🤝 Multi-Agent Systems for Financial Automation
 
 ---
