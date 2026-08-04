@@ -33,9 +33,45 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 <div align="center">
 <table>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,django,flask,react,aws,gcp,azure,docker,kubernetes,postgres,mongodb" /></td>
+    <td><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,django,flask,react,aws,gcp,azure,docker,kubernetes,postgres" /></td>
   </tr>
 </table>
+</div>
+
+---
+
+## 🧮 Quant & ML Skills
+
+<div align="center">
+
+**Quant Finance & Financial Engineering**
+
+![Stochastic Calculus](https://img.shields.io/badge/-Stochastic%20Calculus-06B6D4?style=flat-square)
+![Numerical Methods](https://img.shields.io/badge/-Numerical%20Methods-8B5CF6?style=flat-square)
+![Econometrics](https://img.shields.io/badge/-Econometrics-F59E0B?style=flat-square)
+![Portfolio Optimization](https://img.shields.io/badge/-Portfolio%20Optimization-10B981?style=flat-square)
+![Black-Litterman](https://img.shields.io/badge/-Black--Litterman-EC4899?style=flat-square)
+![Risk Parity](https://img.shields.io/badge/-Risk%20Parity-3B82F6?style=flat-square)
+![Monte Carlo Simulation](https://img.shields.io/badge/-Monte%20Carlo%20Simulation-F97316?style=flat-square)
+![Market Microstructure](https://img.shields.io/badge/-Market%20Microstructure-F59E0B?style=flat-square)
+<br>
+![Options Pricing](https://img.shields.io/badge/-Options%20Pricing%20%28Black--Scholes%2C%20Binomial%2C%20Heston%29-14B8A6?style=flat-square)
+![Value-at-Risk & CVaR](https://img.shields.io/badge/-Value--at--Risk%20%26%20CVaR-A855F7?style=flat-square)
+![GARCH & Stochastic Volatility](https://img.shields.io/badge/-GARCH%20%26%20Stochastic%20Volatility-EF4444?style=flat-square)
+![Factor Models](https://img.shields.io/badge/-Factor%20Models%20%28Fama--French%29-06B6D4?style=flat-square)
+![Fixed Income & Yield Curves](https://img.shields.io/badge/-Fixed%20Income%20%26%20Yield%20Curves-8B5CF6?style=flat-square)
+
+**Machine Learning & Quant Research**
+
+![Time Series Modeling](https://img.shields.io/badge/-Time%20Series%20Modeling-10B981?style=flat-square)
+![Walk-Forward Backtesting](https://img.shields.io/badge/-Walk--Forward%20Backtesting-EC4899?style=flat-square)
+![SHAP & Explainable AI](https://img.shields.io/badge/-SHAP%20%26%20Explainable%20AI-3B82F6?style=flat-square)
+![Reinforcement Learning](https://img.shields.io/badge/-Reinforcement%20Learning%20%28PPO%2C%20DDPG%2C%20SAC%2C%20QR--DDPG%29-F97316?style=flat-square)
+<br>
+![Deep Learning](https://img.shields.io/badge/-Deep%20Learning%20%28LSTM%2C%20Transformers%29-14B8A6?style=flat-square)
+![Graph Neural Networks](https://img.shields.io/badge/-Graph%20Neural%20Networks-A855F7?style=flat-square)
+![Feature Engineering](https://img.shields.io/badge/-Feature%20Engineering-EF4444?style=flat-square)
+
 </div>
 
 ---
