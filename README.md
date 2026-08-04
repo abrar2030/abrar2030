@@ -41,11 +41,10 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 ---
 
 ## 🧮 Quant & ML Skills
-
+ 
 <div align="center">
-
 **Quant Finance & Financial Engineering**
-
+ 
 ![Stochastic Calculus](https://img.shields.io/badge/-Stochastic%20Calculus-06B6D4?style=flat-square)
 ![Numerical Methods](https://img.shields.io/badge/-Numerical%20Methods-8B5CF6?style=flat-square)
 ![Econometrics](https://img.shields.io/badge/-Econometrics-F59E0B?style=flat-square)
@@ -59,10 +58,12 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 ![GARCH Models](https://img.shields.io/badge/-GARCH%20Models-EF4444?style=flat-square)
 ![Factor Models](https://img.shields.io/badge/-Factor%20Models-06B6D4?style=flat-square)
 ![Fixed Income](https://img.shields.io/badge/-Fixed%20Income-8B5CF6?style=flat-square)
-![Market Microstructure](https://img.shields.io/badge/-Market%20Microstructure-F59E0B?style=flat-square)
-
+![Interest Rate Modeling](https://img.shields.io/badge/-Interest%20Rate%20Modeling-F59E0B?style=flat-square)
+![Credit Risk](https://img.shields.io/badge/-Credit%20Risk-10B981?style=flat-square)
+![Market Microstructure](https://img.shields.io/badge/-Market%20Microstructure-EC4899?style=flat-square)
+ 
 **Machine Learning & Quant Research**
-
+ 
 ![Time Series Modeling](https://img.shields.io/badge/-Time%20Series%20Modeling-10B981?style=flat-square)
 ![Walk-Forward Backtesting](https://img.shields.io/badge/-Walk--Forward%20Backtesting-EC4899?style=flat-square)
 ![SHAP & Explainable AI](https://img.shields.io/badge/-SHAP%20%26%20Explainable%20AI-3B82F6?style=flat-square)
@@ -71,7 +72,9 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 ![Deep Learning](https://img.shields.io/badge/-Deep%20Learning%20%28LSTM%2C%20Transformers%29-14B8A6?style=flat-square)
 ![Graph Neural Networks](https://img.shields.io/badge/-Graph%20Neural%20Networks-A855F7?style=flat-square)
 ![Feature Engineering](https://img.shields.io/badge/-Feature%20Engineering-EF4444?style=flat-square)
-
+![Bayesian Networks](https://img.shields.io/badge/-Bayesian%20Networks-06B6D4?style=flat-square)
+![Regime Detection](https://img.shields.io/badge/-Regime%20Detection-8B5CF6?style=flat-square)
+ 
 </div>
 
 ---
