@@ -12,7 +12,7 @@
 
 ---
 
-## 👤 About Me
+## About Me
 
 Quantitative researcher and engineer building **explainable, production-ready AI systems** for real-world financial environments. My work spans portfolio optimization, volatility forecasting, market microstructure analysis, and CBDC liquidity management.
 
@@ -20,7 +20,7 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=abrar2030&hide_border=true&background=0D1117&stroke=232B36&ring=56D4DD&fire=E3B341&currStreakLabel=56D4DD&sideLabels=C9D1D9&dates=7D8590&currStreakNum=C9D1D9&sideNums=C9D1D9" />
@@ -28,62 +28,26 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 
 ---
 
-## 🛠️ Languages & Tools
+## Tech Stack
 
-<div align="center">
-<table>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,django,flask,react,aws,gcp,azure,docker,kubernetes,postgres" /></td>
-  </tr>
-</table>
-</div>
+<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi,django,flask,react,aws,gcp,azure,docker,kubernetes,postgres" />
 
----
+## Core Expertise
 
-## 🧮 Quant & ML Skills
- 
-<div align="center">
-  
-**Quant Finance & Financial Engineering**
- 
-![Stochastic Calculus](https://img.shields.io/badge/-Stochastic%20Calculus-06B6D4?style=flat-square)
-![Numerical Methods](https://img.shields.io/badge/-Numerical%20Methods-8B5CF6?style=flat-square)
-![Econometrics](https://img.shields.io/badge/-Econometrics-F59E0B?style=flat-square)
-![Portfolio Optimization](https://img.shields.io/badge/-Portfolio%20Optimization-10B981?style=flat-square)
-![Black-Litterman](https://img.shields.io/badge/-Black--Litterman-EC4899?style=flat-square)
-![Risk Parity](https://img.shields.io/badge/-Risk%20Parity-3B82F6?style=flat-square)
-![Monte Carlo Simulation](https://img.shields.io/badge/-Monte%20Carlo%20Simulation-F97316?style=flat-square)
-<br>
-![Options Pricing](https://img.shields.io/badge/-Options%20Pricing-14B8A6?style=flat-square)
-![VaR & CVaR](https://img.shields.io/badge/-VaR%20%26%20CVaR-A855F7?style=flat-square)
-![GARCH Models](https://img.shields.io/badge/-GARCH%20Models-EF4444?style=flat-square)
-![Factor Models](https://img.shields.io/badge/-Factor%20Models-06B6D4?style=flat-square)
-![Fixed Income](https://img.shields.io/badge/-Fixed%20Income-8B5CF6?style=flat-square)
-![Interest Rate Modeling](https://img.shields.io/badge/-Interest%20Rate%20Modeling-F59E0B?style=flat-square)
-![Credit Risk](https://img.shields.io/badge/-Credit%20Risk-10B981?style=flat-square)
-![Market Microstructure](https://img.shields.io/badge/-Market%20Microstructure-EC4899?style=flat-square)
- 
-**Machine Learning & Quant Research**
- 
-![Time Series Modeling](https://img.shields.io/badge/-Time%20Series%20Modeling-10B981?style=flat-square)
-![Walk-Forward Backtesting](https://img.shields.io/badge/-Walk--Forward%20Backtesting-EC4899?style=flat-square)
-![SHAP & Explainable AI](https://img.shields.io/badge/-SHAP%20%26%20Explainable%20AI-3B82F6?style=flat-square)
-![Reinforcement Learning](https://img.shields.io/badge/-Reinforcement%20Learning%20%28PPO%2C%20DDPG%2C%20SAC%2C%20QR--DDPG%29-F97316?style=flat-square)
-<br>
-![Deep Learning](https://img.shields.io/badge/-Deep%20Learning%20%28LSTM%2C%20Transformers%29-14B8A6?style=flat-square)
-![Graph Neural Networks](https://img.shields.io/badge/-Graph%20Neural%20Networks-A855F7?style=flat-square)
-![Feature Engineering](https://img.shields.io/badge/-Feature%20Engineering-EF4444?style=flat-square)
-![Bayesian Networks](https://img.shields.io/badge/-Bayesian%20Networks-06B6D4?style=flat-square)
-![Regime Detection](https://img.shields.io/badge/-Regime%20Detection-8B5CF6?style=flat-square)
- 
-</div>
+| Quantitative Finance | Machine Learning and Research |
+|---|---|
+| Stochastic calculus and numerical methods | Time series modeling and walk forward backtesting |
+| Portfolio optimization, Black-Litterman, risk parity | Reinforcement learning: PPO, DDPG, SAC, QR-DDPG |
+| Options pricing and Monte Carlo simulation | Deep learning: LSTM and Transformers |
+| VaR, CVaR, and GARCH models | Graph neural networks |
+| Fixed income and interest rate modeling | Feature engineering and Bayesian networks |
+| Credit risk and market microstructure | SHAP, explainable AI, and regime detection |
+| Factor models and econometrics | Multi-agent systems for financial automation |
 
----
-
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
-|---|---|---|
+|:---|:---|:---|
 | [**AADXVA**](https://github.com/quantsingularity/AADXVA) | Header-only C++20 adjoint algorithmic differentiation engine for equity XVA and wrong-way risk | `C++20` |
 | [**AlphaMind**](https://github.com/quantsingularity/AlphaMind) | Institutional-grade AI trading system: alternative data, RL/ensemble models, smart order routing, Bayesian VaR risk framework | `Python` |
 | [**ChainFinity**](https://github.com/quantsingularity/ChainFinity) | Cross-chain DeFi risk management platform with TensorFlow/LSTM volatility forecasting | `FastAPI` `Solidity` |
@@ -99,38 +63,27 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 
 </div>
 
----
+## Research and Publications
 
-## 📝 Research & Publications
+Four papers published across SSRN, ResearchGate, and Zenodo, covering quantitative finance, DeFi, and AI driven market systems.
 
-> Four papers published on **ResearchGate**, **Zenodo**, and **SSRN**, covering quantitative finance, DeFi, and AI-driven market systems.
+[![SSRN](https://img.shields.io/badge/SSRN-154881?style=flat-square&logo=ssrn&logoColor=white)](https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10498476)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Abrar-Ahmed-59)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=fbBhpwIAAAAJ&hl=en)
 
-[![SSRN](https://img.shields.io/badge/SSRN-Research_Papers-154881?style=flat-square&logo=ssrn&logoColor=white)](https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10498476)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Abrar-Ahmed-59)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=fbBhpwIAAAAJ&hl=en)
+## Research Interests
 
----
+| | |
+|---|---|
+| Volatility forecasting and regime detection | Deep reinforcement learning for trading |
+| CBDC liquidity management and systemic risk | Quantum finance and quantum machine learning |
+| Market microstructure and spoofing detection | Adjoint differentiation and counterparty risk |
+| Monte Carlo methods for derivatives pricing | Explainable AI and model interpretability |
+| Portfolio optimization and risk allocation | Multi-agent systems for financial automation |
 
-## 🔎 Research Interests
+## Licenses and Certifications
 
-- 📉 Volatility Forecasting & Regime Detection
-- 🏦 CBDC Liquidity Management & Systemic Risk
-- 🕵️ Market Microstructure & Spoofing Detection
-- 🔬 Deep Reinforcement Learning for Trading
-- ⚛️ Quantum Finance & Quantum Machine Learning
-- 🧮 Adjoint Differentiation & Counterparty Risk
-- 🎲 Monte Carlo Methods for Derivatives Pricing
-- 🧠 Explainable AI & Model Interpretability
-- 📈 Portfolio Optimization & Risk Allocation
-- 🤝 Multi-Agent Systems for Financial Automation
-
----
-
-## 🎓 Licenses & Certifications
-
-- **Deep Learning Fundamentals Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/08d19edd-8038-476a-a874-bf8a8d29aff2)
-- **Foundations of Financial Engineering** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/33821474-c2f4-43a8-9e33-0a2fc5eb64f1)
-- **Applied AI Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/14e2b4d4-c845-4a3e-a2ba-fed860deb5e6)
-- **Applied Data Science Lab** &middot; WorldQuant University &middot; [Credential](https://www.credly.com/badges/6f482853-9ace-4f53-872f-ee534f785a91)
-
----
+- Deep Learning Fundamentals Lab, WorldQuant University: [Credential](https://www.credly.com/badges/08d19edd-8038-476a-a874-bf8a8d29aff2)
+- Foundations of Financial Engineering, WorldQuant University: [Credential](https://www.credly.com/badges/33821474-c2f4-43a8-9e33-0a2fc5eb64f1)
+- Applied AI Lab, WorldQuant University: [Credential](https://www.credly.com/badges/14e2b4d4-c845-4a3e-a2ba-fed860deb5e6)
+- Applied Data Science Lab, WorldQuant University: [Credential](https://www.credly.com/badges/6f482853-9ace-4f53-872f-ee534f785a91)
