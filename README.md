@@ -33,7 +33,7 @@ I hold an MSc in Financial Engineering (in progress, WorldQuant University) and 
 <div align="center">
 <table>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=python,r,cpp,pytorch,tensorflow,aws,gcp,azure,docker,kubernetes,postgres,mongodb,git,latex,matlab" /></td>
+    <td><img src="https://skillicons.dev/icons?i=python,cpp,r,pytorch,tensorflow,aws,gcp,azure,docker,kubernetes,postgres,mongodb,git,latex,matlab" /></td>
   </tr>
 </table>
 </div>
