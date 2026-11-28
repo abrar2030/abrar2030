@@ -16,7 +16,7 @@
 
 Quantitative researcher and engineer building **explainable, production-ready AI systems** for real-world financial environments. My work spans portfolio optimization, volatility forecasting, market microstructure analysis, and CBDC liquidity management.
 
-I hold an MSc in Financial Engineering (in progress, WorldQuant University) and a BSc in Computer Science (Stipendium Hungaricum full scholarship, E&ouml;tv&ouml;s Lor&aacute;nd University, Budapest, selected from over 10,000 applicants), while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
+I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium Hungaricum full scholarship, E&ouml;tv&ouml;s Lor&aacute;nd University, Budapest, selected from over 10,000 applicants), while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
 
 ---
 
@@ -98,7 +98,11 @@ Four papers published across SSRN, ResearchGate, and Zenodo, covering quantitati
 
 ## Licenses and Certifications
 
-- Deep Learning Fundamentals Lab, WorldQuant University: [Credential](https://www.credly.com/badges/08d19edd-8038-476a-a874-bf8a8d29aff2)
-- Foundations of Financial Engineering, WorldQuant University: [Credential](https://www.credly.com/badges/33821474-c2f4-43a8-9e33-0a2fc5eb64f1)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/abrar-ahmed/badges/credly)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/abrar2030)
+[![Google Skills](https://img.shields.io/badge/Google_Skills-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/1601f1ee-b805-48be-a523-753d139f53cf)
+
 - Applied AI Lab, WorldQuant University: [Credential](https://www.credly.com/badges/14e2b4d4-c845-4a3e-a2ba-fed860deb5e6)
 - Applied Data Science Lab, WorldQuant University: [Credential](https://www.credly.com/badges/6f482853-9ace-4f53-872f-ee534f785a91)
+- Deep Learning Fundamentals Lab, WorldQuant University: [Credential](https://www.credly.com/badges/08d19edd-8038-476a-a874-bf8a8d29aff2)
+- Foundations of Financial Engineering, WorldQuant University: [Credential](https://www.credly.com/badges/33821474-c2f4-43a8-9e33-0a2fc5eb64f1)
