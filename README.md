@@ -16,7 +16,7 @@
 
 Quantitative researcher and engineer building **explainable, production-ready AI systems** for real-world financial environments. My work spans portfolio optimization, volatility forecasting, market microstructure analysis, and CBDC liquidity management.
 
-I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium Hungaricum full scholarship, E&ouml;tv&ouml;s Lor&aacute;nd University, Budapest, selected from over 10,000 applicants), while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
+I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium Hungaricum Scholarship Holder), while leading [QuantSingularity](https://quantsingularity.github.io/Ledger/), an independent research and engineering lab with an open-source portfolio of 70+ repositories.
 
 ---
 
