@@ -90,7 +90,7 @@ I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium
 </tr>
 <tr>
 <td valign="top">
-Tests whether one-day-ahead machine learning forecasts still add value to multi-asset allocation after transaction costs, benchmarked against equal-weight and mean-variance portfolios.
+Tests whether one-day-ahead ML forecasts still add value to multi-asset allocation after costs, against equal-weight and mean-variance benchmarks.
 </td>
 <td valign="top">
 A digital payment platform built on Spring Boot microservices, with Python machine learning models that detect fraudulent transactions.
