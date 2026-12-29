@@ -44,7 +44,7 @@ I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium
 | Credit risk and market microstructure | SHAP, explainable AI, and regime detection |
 | Factor models and econometrics | Multi-agent systems for financial automation |
 
-## Featured Projects
+## Projects
 
 | Project | Description | Stack |
 |:---|:---|:---|
@@ -67,51 +67,63 @@ I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<img src="https://img.shields.io/badge/MSc_Financial_Engineering_%C2%B7_WorldQuant_University_%C2%B7_November_2026-0E7C86?style=flat-square" alt="MSc Financial Engineering · WorldQuant University · November 2026" />
+<th width="50%">🎓 MSc Financial Engineering</th>
+<th width="50%">💻 BSc Computer Science</th>
+</tr>
+<tr>
+<td align="center">
+<sub>WorldQuant University &nbsp;•&nbsp; November 2026</sub>
 </td>
-<td width="50%" align="center" valign="top">
-<img src="https://img.shields.io/badge/BSc_Computer_Science_%C2%B7_ELTE_Budapest_%C2%B7_January_2025-9A5B00?style=flat-square" alt="BSc Computer Science · ELTE Budapest · January 2025" />
+<td align="center">
+<sub>ELTE Budapest &nbsp;•&nbsp; January 2025</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<b>Machine Learning (Deep) Application to Portfolio Allocation</b><br>
+<td align="center" valign="top">
+<h3>Machine Learning (Deep) Application to Portfolio Allocation</h3>
 <i>Do One-Day-Ahead Forecasts Survive Transaction Costs in a Multi-Asset Portfolio?</i>
 </td>
-<td width="50%" align="center" valign="top">
-<b>PayNext</b><br>
+<td align="center" valign="top">
+<h3>PayNext</h3>
 <i>Microservices-Based FinTech Payment Solutions</i>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-Tests whether machine learning one-day-ahead forecasts still add value in multi-asset portfolio allocation after transaction costs, compared against equal-weight and mean-variance benchmarks.
+<td valign="top">
+Tests whether one-day-ahead machine learning forecasts still add value to multi-asset allocation after transaction costs, benchmarked against equal-weight and mean-variance portfolios.
 </td>
-<td width="50%" valign="top">
-A FinTech payment platform built as Spring Boot microservices, paired with Python machine learning models that detect fraud in digital payment transactions.
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<sub>Authors: <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a>, <a href="https://www.researchgate.net/profile/Timothy-Fallah">Timothy Franklin Fallah</a>, <a href="https://www.researchgate.net/profile/Adebowale-Adekoya-3">Adebowale Solomon Adekoya</a><br>
-Advisor: Ritabrata Bhattacharyya</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<sub>Author: <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a><br>
-Advisor: Dr. Alwahab Dhulfiqar Zoltán</sub>
+<td valign="top">
+A digital payment platform built on Spring Boot microservices, with Python machine learning models that detect fraudulent transactions.
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<a href="https://www.researchgate.net/publication/419098138_Machine_Learning_Deep_Application_to_Portfolio_Allocation_Do_One-Day-Ahead_Forecasts_Survive_Transaction_Costs_in_a_Multi-Asset_Portfolio"><img src="https://img.shields.io/badge/Read-ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="Read on ResearchGate" /></a>
-<a href="https://doi.org/10.13140/RG.2.2.18044.58240"><img src="https://img.shields.io/badge/DOI-Link-E8A33D?style=flat-square" alt="DOI 10.13140/RG.2.2.18044.58240" /></a>
-<a href="https://github.com/abrar2030/WQU-Capstone-Project"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code on GitHub" /></a>
+<td align="center">
+<code>Deep Learning</code> <code>Portfolio Allocation</code> <code>Transaction Costs</code>
 </td>
-<td width="50%" align="center">
-<a href="https://www.researchgate.net/publication/419659114_PayNext_Microservices-Based_FinTech_Payment_Solutions"><img src="https://img.shields.io/badge/Read-ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="Read on ResearchGate" /></a>
-<a href="https://doi.org/10.13140/RG.2.2.18996.49280"><img src="https://img.shields.io/badge/DOI-Link-E8A33D?style=flat-square" alt="DOI 10.13140/RG.2.2.18996.49280" /></a>
-<a href="https://github.com/abrar2030/ELTE-Thesis"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code on GitHub" /></a>
+<td align="center">
+<code>Spring Boot</code> <code>Python</code> <code>Fraud Detection</code>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<sub><b>Authors:</b> <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a>, <a href="https://www.researchgate.net/profile/Timothy-Fallah">Timothy Franklin Fallah</a>, <a href="https://www.researchgate.net/profile/Adebowale-Adekoya-3">Adebowale Solomon Adekoya</a><br>
+<b>Advisor:</b> Ritabrata Bhattacharyya</sub>
+</td>
+<td align="center" valign="top">
+<sub><b>Author:</b> <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a><br>
+<b>Advisor:</b> Dr. Alwahab Dhulfiqar Zoltán</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.researchgate.net/publication/419098138_Machine_Learning_Deep_Application_to_Portfolio_Allocation_Do_One-Day-Ahead_Forecasts_Survive_Transaction_Costs_in_a_Multi-Asset_Portfolio"><img src="https://img.shields.io/badge/Paper-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="Read the paper" /></a>
+<a href="https://github.com/abrar2030/WQU-Capstone-Project"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the code" /></a>
+<a href="https://doi.org/10.13140/RG.2.2.18044.58240"><img src="https://img.shields.io/badge/DOI-E8A33D?style=for-the-badge&logo=doi&logoColor=white" alt="DOI 10.13140/RG.2.2.18044.58240" /></a>
+</td>
+<td align="center">
+<a href="https://www.researchgate.net/publication/419659114_PayNext_Microservices-Based_FinTech_Payment_Solutions"><img src="https://img.shields.io/badge/Paper-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="Read the paper" /></a>
+<a href="https://github.com/abrar2030/ELTE-Thesis"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the code" /></a>
+<a href="https://doi.org/10.13140/RG.2.2.18996.49280"><img src="https://img.shields.io/badge/DOI-E8A33D?style=for-the-badge&logo=doi&logoColor=white" alt="DOI 10.13140/RG.2.2.18996.49280" /></a>
 </td>
 </tr>
 </table>
