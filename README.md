@@ -80,11 +80,11 @@ I hold an MSc in Financial Engineering and a BSc in Computer Science (Stipendium
 </tr>
 <tr>
 <td align="center" valign="top">
-<h3>Machine Learning (Deep) Application to Portfolio Allocation</h3>
+<h4>Machine Learning (Deep) Application to Portfolio Allocation</h4>
 <i>Do One-Day-Ahead Forecasts Survive Transaction Costs in a Multi-Asset Portfolio?</i>
 </td>
 <td align="center" valign="top">
-<h3>PayNext</h3>
+<h4>PayNext</h4>
 <i>Microservices-Based FinTech Payment Solutions</i>
 </td>
 </tr>
