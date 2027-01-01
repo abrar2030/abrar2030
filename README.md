@@ -26,19 +26,6 @@
 <a href="https://github.com/QuantSingularity/AlphaMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-alphamind-dark.png"><img src="assets/project-alphamind.png" width="412" alt="AlphaMind: Full-stack quant trading platform with forecasting, reinforcement learning, generative models and risk analytics"></picture></a>
 <a href="https://github.com/QuantSingularity/Agentic-AI-for-Quantitative-Research-and-Alpha-Discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-agentic-alpha-research-dark.png"><img src="assets/project-agentic-alpha-research.png" width="412" alt="Agentic Alpha Research: Multi-agent system that takes quant research from literature review to backtest and report, with or without an LLM"></picture></a>
 </p>
-<p align="center">
-<a href="https://github.com/QuantSingularity/DeltaForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-deltaforge-dark.png"><img src="assets/project-deltaforge.png" width="412" alt="DeltaForge: Agentic trading system for crypto and forex: 26 strategies vote, an ML scorer rates each trade and risk limits apply"></picture></a>
-<a href="https://github.com/QuantSingularity/AlphaForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-alphaforge-dark.png"><img src="assets/project-alphaforge.png" width="412" alt="AlphaForge: Research and trading platform with a C++20 core for backtesting, risk and portfolio accounting, plus a web terminal"></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/QuantSingularity/BTOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-btos-dark.png"><img src="assets/project-btos.png" width="412" alt="BTOS: Deterministic, event-driven platform for researching systematic strategies, with event log replay and seeded randomness"></picture></a>
-<a href="https://github.com/QuantSingularity/QuantLOB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quantlob-dark.png"><img src="assets/project-quantlob.png" width="412" alt="QuantLOB: High-performance limit order book simulator with nanosecond-level event processing and LOBSTER replay"></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/QuantSingularity/AADXVA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aadxva-dark.png"><img src="assets/project-aadxva.png" width="412" alt="AADXVA: Header-only C++20 adjoint algorithmic differentiation engine for equity XVA and wrong-way risk"></picture></a>
-<a href="https://github.com/QuantSingularity/radonlab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-radonlab-dark.png"><img src="assets/project-radonlab.png" width="412" alt="radonlab: Python library for Monte Carlo Greeks on discontinuous payoffs via likelihood-ratio, smoothing, and conditional MC, published on PyPI"></picture></a>
-</p>
-
 <div align="center">
 
 [![More projects](https://img.shields.io/badge/View_all_repositories-QuantSingularity-E8A33D?style=for-the-badge)](https://quantsingularity.github.io/Ledger/)
