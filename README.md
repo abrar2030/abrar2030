@@ -54,7 +54,6 @@
 <a href="https://github.com/abrar2030/WQU-Capstone-Project"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the code" /></a>
 <a href="https://doi.org/10.13140/RG.2.2.18044.58240"><img src="https://img.shields.io/badge/DOI-E8A33D?style=for-the-badge&logo=doi&logoColor=white" alt="DOI 10.13140/RG.2.2.18044.58240" /></a>
 </p>
-<p><sub><b>Authors:</b> <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a>, <a href="https://www.researchgate.net/profile/Timothy-Fallah">Timothy Franklin Fallah</a>, <a href="https://www.researchgate.net/profile/Adebowale-Adekoya-3">Adebowale Solomon Adekoya</a> &nbsp;|&nbsp; <b>Advisor:</b> Ritabrata Bhattacharyya</sub></p>
 </div>
 
 <div align="center">
@@ -64,7 +63,6 @@
 <a href="https://github.com/abrar2030/ELTE-Thesis"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the code" /></a>
 <a href="https://doi.org/10.13140/RG.2.2.18996.49280"><img src="https://img.shields.io/badge/DOI-E8A33D?style=for-the-badge&logo=doi&logoColor=white" alt="DOI 10.13140/RG.2.2.18996.49280" /></a>
 </p>
-<p><sub><b>Author:</b> <a href="https://www.researchgate.net/profile/Abrar-Ahmed-59">Abrar Ahmed</a> &nbsp;|&nbsp; <b>Advisor:</b> Dr. Alwahab Dhulfiqar Zoltán</sub></p>
 </div>
 
 ## Research and Publications
